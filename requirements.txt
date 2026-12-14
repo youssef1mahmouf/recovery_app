@@ -1,0 +1,17 @@
+# Core dependencies
+pywin32>=305
+psutil>=5.9.0
+PySide6>=6.6.0
+Pillow>=10.0.0
+opencv-python>=4.7.0
+watchdog>=3.0.0
+
+# Data recovery specific
+python-lzo>=1.14  # For deep scan support
+dissect.ntfs>=3.0.0  # Read-only NTFS MFT parsing for deleted-file recovery
+
+# Report generation
+reportlab>=4.0.0  # For HTML report generation
+
+# Additional utilities
+python-magic>=0.4.26  # For file type detection
